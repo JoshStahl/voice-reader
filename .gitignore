@@ -1,0 +1,31 @@
+# Generated audio
+output/
+*.wav
+*.mp3
+*.flac
+
+# App config and voice sample (personal data)
+config.json
+reference.wav
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+f5tts-env/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp

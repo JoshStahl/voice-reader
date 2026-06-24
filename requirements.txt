@@ -1,0 +1,6 @@
+customtkinter
+sounddevice
+soundfile
+python-pptx
+numpy
+f5-tts
